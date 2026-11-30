@@ -1,4 +1,13 @@
+.venv/
 venv/
-data/
+env/
+data/raw/
+data/processed/
+models/
+submissions/
 __pycache__/
-.DS_Store
+*.py[cod]
+.ipynb_checkpoints/
+.agents/
+.codex/
+.vscode/
